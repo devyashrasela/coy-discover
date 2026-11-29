@@ -33,3 +33,6 @@ Open [http://localhost:3000](http://localhost:3000) (automatically redirects to 
 - `POST /api/swipe` — Records `{ profileId, action: "like" | "pass" }` and returns `{ matched, matchedProfile? }`
 - `GET /api/matches` — Returns all mutual matches ordered by most recent
 - `POST /api/seed` — Dev-only endpoint to reset and re-seed the database
+
+ 
+
